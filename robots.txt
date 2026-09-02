@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antaluxyapi.com.tr/sitemap.xml
