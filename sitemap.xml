@@ -2,7 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://antaluxyapi.com.tr/</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-09-03</lastmod>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/asma-tavan.html</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/duvar-nisi.html</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/komple-tadilat.html</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/santiye-taseronluk.html</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://antaluxyapi.com.tr/projeler/kavisli-asma-tavan.html</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://antaluxyapi.com.tr/projeler/led-isik-havuzu.html</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://antaluxyapi.com.tr/projeler/duvar-nisi.html</loc><lastmod>2026-09-03</lastmod></url>
 </urlset>
