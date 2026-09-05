@@ -126,16 +126,67 @@
 <!-- ================= HEADER ================= -->
 <header id="site-header" class="fixed top-0 inset-x-0 z-50 bg-anthracite-deep/90 backdrop-blur border-b border-anthracite-line">
   <div class="max-w-7xl mx-auto px-5 md:px-8 h-[76px] flex items-center justify-between">
-    <a href="#hero" class="flex items-center gap-2.5 shrink-0">
+    <a href="index.html" class="flex items-center gap-2.5 shrink-0">
       <img src="img/logo.png" width="150" height="150" alt="Antalux Yapı logosu" class="w-10 h-10 rounded-full">
       <span class="font-display text-xl text-ivory tracking-tight">Antalux <span class="text-amber">Yapı</span></span>
     </a>
 
-    <nav class="hidden lg:flex items-center gap-9 text-[15px] text-ivory/80">
-      <a href="#hizmetler" class="hover:text-amber transition-colors">Hizmetler</a>
-      <a href="#imza-projeler" class="hover:text-amber transition-colors">İmza Projeler</a>
-      <a href="#kurumsal" class="hover:text-amber transition-colors">Kurumsal / Taşeronluk</a>
-      <a href="#iletisim" class="hover:text-amber transition-colors">İletişim</a>
+    <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-[15px] text-ivory/80" aria-label="Ana menü">
+      <div class="relative group">
+        <a href="#hizmetler" class="flex items-center gap-1.5 px-2.5 py-2 hover:text-amber transition-colors">Hizmetler
+          <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+        </a>
+        <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 invisible opacity-0 translate-y-1 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0">
+          <div class="w-72 rounded-2xl bg-anthracite-surface border border-anthracite-line p-2 shadow-2xl shadow-black/40">
+            <a href="hizmetler/asma-tavan.html" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <span class="text-amber text-xs font-extrabold mt-0.5 w-6 shrink-0">01</span>
+              <span><span class="block text-sm font-semibold text-ivory">Asma Tavan & Gizli LED</span><span class="block text-xs text-ivory/50">Kavisli formlar & ışık havuzları</span></span>
+            </a>
+            <a href="hizmetler/duvar-nisi.html" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <span class="text-amber text-xs font-extrabold mt-0.5 w-6 shrink-0">02</span>
+              <span><span class="block text-sm font-semibold text-ivory">Duvar Nişi & TV Ünitesi</span><span class="block text-xs text-ivory/50">Işıklı niş, panel & raf</span></span>
+            </a>
+            <a href="hizmetler/komple-tadilat.html" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <span class="text-amber text-xs font-extrabold mt-0.5 w-6 shrink-0">03</span>
+              <span><span class="block text-sm font-semibold text-ivory">Komple Tadilat</span><span class="block text-xs text-ivory/50">Anahtar teslim ince yapı</span></span>
+            </a>
+            <a href="hizmetler/santiye-taseronluk.html" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <span class="text-amber text-xs font-extrabold mt-0.5 w-6 shrink-0">04</span>
+              <span><span class="block text-sm font-semibold text-ivory">Şantiye Taşeronluğu</span><span class="block text-xs text-ivory/50">Müteahhitlere ekip gücü</span></span>
+            </a>
+            <div class="h-px bg-anthracite-line my-1.5 mx-2"></div>
+            <a href="#hizmetler" class="block rounded-xl px-3.5 py-2.5 text-sm text-ivory/70 hover:text-amber transition-colors">Bireysel & Kurumsal Çalışma Modelleri →</a>
+          </div>
+        </div>
+      </div>
+      <div class="relative group">
+        <a href="#galeri" class="flex items-center gap-1.5 px-2.5 py-2 hover:text-amber transition-colors">İmza Projeler
+          <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+        </a>
+        <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 invisible opacity-0 translate-y-1 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0">
+          <div class="w-72 rounded-2xl bg-anthracite-surface border border-anthracite-line p-2 shadow-2xl shadow-black/40">
+            <a href="#galeri" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <span class="text-amber text-xs font-extrabold mt-0.5 w-6 shrink-0">◈</span>
+              <span><span class="block text-sm font-semibold text-ivory">Tüm İşler & Galeri</span><span class="block text-xs text-ivory/50">Gerçek uygulama fotoğrafları</span></span>
+            </a>
+            <div class="h-px bg-anthracite-line my-1.5 mx-2"></div>
+            <a href="projeler/kavisli-asma-tavan.html" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <img src="img/hero-tavan-nis.jpg" width="864" height="1087" loading="lazy" decoding="async" alt="" class="w-12 h-12 rounded-lg object-cover shrink-0">
+              <span><span class="block text-sm font-semibold text-ivory">Kavisli Asma Tavan</span><span class="block text-xs text-ivory/50">Çiçek motifli proje incelemesi</span></span>
+            </a>
+            <a href="projeler/led-isik-havuzu.html" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <img src="img/galeri-oval-havuz.jpg" width="900" height="900" loading="lazy" decoding="async" alt="" class="w-12 h-12 rounded-lg object-cover shrink-0">
+              <span><span class="block text-sm font-semibold text-ivory">Gizli LED Işık Havuzu</span><span class="block text-xs text-ivory/50">Oval formda ışık çözümü</span></span>
+            </a>
+            <a href="projeler/duvar-nisi.html" class="flex items-start gap-3 rounded-xl px-3.5 py-2.5 hover:bg-anthracite-surface2 transition-colors">
+              <img src="img/galeri-v-nis.jpg" width="531" height="900" loading="lazy" decoding="async" alt="" class="w-12 h-12 rounded-lg object-cover shrink-0">
+              <span><span class="block text-sm font-semibold text-ivory">Işıklı Duvar Nişi</span><span class="block text-xs text-ivory/50">V formlu dekoratif uygulama</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <a href="#kurumsal" class="px-2.5 py-2 hover:text-amber transition-colors">Kurumsal / Taşeronluk</a>
+      <a href="#iletisim" class="px-2.5 py-2 hover:text-amber transition-colors">İletişim</a>
     </nav>
 
     <div class="hidden lg:flex items-center gap-3">
@@ -150,11 +201,43 @@
     </button>
   </div>
 
-  <div id="mobile-menu" class="hidden lg:hidden border-t border-anthracite-line bg-anthracite-deep px-5 py-5 space-y-4">
-    <a href="#hizmetler" class="block text-ivory/85">Hizmetler</a>
-    <a href="#imza-projeler" class="block text-ivory/85">İmza Projeler</a>
-    <a href="#kurumsal" class="block text-ivory/85">Kurumsal / Taşeronluk</a>
-    <a href="#iletisim" class="block text-ivory/85">İletişim</a>
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-anthracite-line bg-anthracite-deep px-5 py-5 space-y-5">
+    <div>
+      <p class="text-amber text-[11px] font-extrabold tracking-[0.14em] mb-2">Hizmetler</p>
+      <div class="space-y-0.5">
+        <a href="hizmetler/asma-tavan.html" class="block text-ivory/85 py-1 pl-3">Asma Tavan & Gizli LED</a>
+        <a href="hizmetler/duvar-nisi.html" class="block text-ivory/85 py-1 pl-3">Duvar Nişi & TV Ünitesi</a>
+        <a href="hizmetler/komple-tadilat.html" class="block text-ivory/85 py-1 pl-3">Komple Tadilat</a>
+        <a href="hizmetler/santiye-taseronluk.html" class="block text-ivory/85 py-1 pl-3">Şantiye Taşeronluğu</a>
+      </div>
+      <a href="#hizmetler" class="block text-ivory/85 mt-1.5 font-semibold">Bireysel & Kurumsal Modeller</a>
+    </div>
+    <div>
+      <p class="text-amber text-[11px] font-extrabold tracking-[0.14em] mb-2">İmza Projeler</p>
+      <div class="space-y-0.5">
+        <a href="projeler/kavisli-asma-tavan.html" class="block text-ivory/85 py-1 pl-3">Kavisli Asma Tavan Projesi</a>
+        <a href="projeler/led-isik-havuzu.html" class="block text-ivory/85 py-1 pl-3">Gizli LED Işık Havuzu Projesi</a>
+        <a href="projeler/duvar-nisi.html" class="block text-ivory/85 py-1 pl-3">Duvar Nişi Projesi</a>
+      </div>
+      <a href="#galeri" class="block text-ivory/85 mt-1.5 font-semibold">Tüm Galeri</a>
+    </div>
+    <div>
+      <p class="text-amber text-[11px] font-extrabold tracking-[0.14em] mb-2">Bölgeler</p>
+      <div class="flex flex-wrap gap-2">
+        <a href="bolgeler/muratpasa.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Muratpaşa</a>
+        <a href="bolgeler/konyaalti.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Konyaaltı</a>
+        <a href="bolgeler/kepez.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Kepez</a>
+        <a href="bolgeler/dosemealti.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Döşemealtı</a>
+        <a href="bolgeler/lara.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Lara</a>
+        <a href="bolgeler/aksu.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Aksu</a>
+        <a href="bolgeler/kemer.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Kemer</a>
+        <a href="bolgeler/alanya.html" class="text-ivory/70 text-xs border border-anthracite-line rounded-full px-3 py-1.5">Alanya</a>
+      </div>
+    </div>
+    <a href="#kurumsal" class="block text-ivory/85 font-semibold">Kurumsal / Taşeronluk</a>
+    <a href="#iletisim" class="block text-ivory/85 font-semibold">İletişim</a>
+    <a href="rehber/index.html" class="block text-ivory/60 text-sm">Rehber Yazıları</a>
+    <a href="hakkimda.html" class="block text-ivory/60 text-sm">Usta Hakkında</a>
     <a href="#iletisim" class="btn-primary block text-center rounded-full px-5 py-3 text-sm font-semibold">Hızlı Keşif İste</a>
   </div>
 </header>
@@ -219,6 +302,30 @@
   </div>
 </section>
 
+<!-- ================= GÜVEN RAKAMLARI ================= -->
+<section class="border-t border-anthracite-line bg-anthracite-surface/60">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-10 md:py-12">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-y-8 gap-x-6">
+      <div class="flex flex-col items-center text-center">
+        <span class="font-display text-4xl md:text-[2.75rem] text-amber-soft">12+</span>
+        <span class="text-ivory/60 text-xs md:text-sm mt-2 max-w-[180px]">Yıl saha deneyimi, alçı & alçıpan ustalığı</span>
+      </div>
+      <div class="flex flex-col items-center text-center">
+        <span class="font-display text-4xl md:text-[2.75rem] text-amber-soft">300+</span>
+        <span class="text-ivory/60 text-xs md:text-sm mt-2 max-w-[180px]">Tamamlanan konut, villa ve işyeri uygulaması</span>
+      </div>
+      <div class="flex flex-col items-center text-center">
+        <span class="font-display text-4xl md:text-[2.75rem] text-amber-soft">40+</span>
+        <span class="text-ivory/60 text-xs md:text-sm mt-2 max-w-[180px]">Şantiye / otel projesinde taşeron ekip</span>
+      </div>
+      <div class="flex flex-col items-center text-center">
+        <span class="font-display text-4xl md:text-[2.75rem] text-amber-soft">8</span>
+        <span class="text-ivory/60 text-xs md:text-sm mt-2 max-w-[180px]">İlçede ücretsiz yerinde keşif</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= İMZA UZMANLIKLARIMIZ ================= -->
 <section id="imza-projeler" class="py-20 md:py-28 border-t border-anthracite-line">
   <div class="max-w-7xl mx-auto px-5 md:px-8">
@@ -230,47 +337,51 @@
     </div>
 
     <div class="grid md:grid-cols-2 gap-5">
-      <a href="#galeri" data-filter="asma-tavan" class="group relative rounded-2xl overflow-hidden md:row-span-2 min-h-[420px]">
+      <a href="hizmetler/asma-tavan.html" class="group relative rounded-2xl overflow-hidden md:row-span-2 min-h-[420px]">
         <img src="img/imza-kavisli-tavan.jpg" width="709" height="900" loading="lazy" decoding="async" alt="Sanatsal geometrik kavisli asma tavan, çiçek motifli" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700">
         <div class="absolute inset-0 bg-gradient-to-t from-anthracite-deep via-anthracite-deep/25 to-transparent"></div>
         <div class="absolute bottom-0 p-7">
           <span class="text-amber text-xs font-semibold tracking-wide">01 — Asma Tavan</span>
           <h3 class="font-display text-2xl text-ivory mt-2 max-w-xs">Sanatsal Geometrik & Kavisli Asma Tavan</h3>
           <p class="text-ivory/70 text-sm mt-2 max-w-sm leading-relaxed">Çiçek motifli, sarmal ve organik formlarda; mekâna özel çizilip kalıplanan üç boyutlu alçıpan tavanlar.</p>
+          <span class="inline-flex items-center gap-2 text-amber font-semibold text-sm mt-4 group-hover:text-amber-soft transition-colors">Hizmet detayı <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
         </div>
       </a>
 
-      <a href="#galeri" data-filter="isik-havuzu" class="group relative rounded-2xl overflow-hidden min-h-[200px]">
+      <a href="hizmetler/asma-tavan.html" class="group relative rounded-2xl overflow-hidden min-h-[200px]">
         <img src="img/imza-led-havuzu.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Gizli LED ışık havuzlu alçıpan tavan" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700">
         <div class="absolute inset-0 bg-gradient-to-t from-anthracite-deep via-anthracite-deep/20 to-transparent"></div>
         <div class="absolute bottom-0 p-6">
           <span class="text-amber text-xs font-semibold tracking-wide">02 — Işık Havuzu</span>
           <h3 class="font-display text-xl text-ivory mt-1.5">Gizli LED & Işık Havuzlu Tavan Çözümleri</h3>
           <p class="text-ivory/70 text-sm mt-1.5 leading-relaxed">Homojen ışık dağılımı, sıfır gölge bırakan pürüzsüz macun ve boya işçiliği.</p>
+          <span class="inline-flex items-center gap-2 text-amber font-semibold text-sm mt-3 group-hover:text-amber-soft transition-colors">Hizmet detayı <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
         </div>
       </a>
 
-      <a href="#galeri" data-filter="duvar-nisi" class="group relative rounded-2xl overflow-hidden min-h-[200px]">
+      <a href="hizmetler/duvar-nisi.html" class="group relative rounded-2xl overflow-hidden min-h-[200px]">
         <img src="img/imza-duvar-nisi.jpg" width="900" height="588" loading="lazy" decoding="async" alt="Işıklı duvar nişi ve TV arka plan ünitesi" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700">
         <div class="absolute inset-0 bg-gradient-to-t from-anthracite-deep via-anthracite-deep/20 to-transparent"></div>
         <div class="absolute bottom-0 p-6">
           <span class="text-amber text-xs font-semibold tracking-wide">03 — Duvar Nişi</span>
           <h3 class="font-display text-xl text-ivory mt-1.5">Özel Üretim Duvar Nişi & TV Üniteleri</h3>
           <p class="text-ivory/70 text-sm mt-1.5 leading-relaxed">Salon ve lobiler için estetik, aydınlatmalı raf ve panel montajı.</p>
+          <span class="inline-flex items-center gap-2 text-amber font-semibold text-sm mt-3 group-hover:text-amber-soft transition-colors">Hizmet detayı <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
         </div>
       </a>
     </div>
 
-    <div class="mt-5 card-surface rounded-2xl p-7 md:p-9 flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-10">
+    <a href="hizmetler/komple-tadilat.html" class="mt-5 card-surface rounded-2xl p-7 md:p-9 flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-10 group hover:border-amber/40 transition-colors">
       <span class="w-14 h-14 rounded-full border border-amber/40 flex items-center justify-center shrink-0">
         <i data-lucide="layers" class="w-6 h-6 text-amber"></i>
       </span>
-      <div>
+      <div class="flex-1">
         <span class="text-amber text-xs font-semibold tracking-wide">04 — Komple Tadilat</span>
         <h3 class="font-display text-xl text-ivory mt-1.5">Komple İnce Yapı & Tadilat</h3>
         <p class="text-ivory/70 text-sm mt-1.5 leading-relaxed max-w-2xl">Seramik, boya, alçı, bölme duvar ve anahtar teslim daire / ofis yenilemede tek muhatap, tek ekip, tek teslim tarihi.</p>
       </div>
-    </div>
+      <span class="inline-flex items-center gap-2 text-amber font-semibold text-sm group-hover:text-amber-soft transition-colors shrink-0">Hizmet detayı <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+    </a>
   </div>
 </section>
 
@@ -329,8 +440,7 @@
     <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
       <div class="max-w-xl">
         <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ivory">Gerçek Proje Galerisi</h2>
-        <p class="mt-4 text-ivory/65 text-[16px] leading-relaxed">Antalya'da tamamladığımız işlerden bir seçki. Kategoriye göre filtreleyin.</p>
-        <p class="mt-3 text-sm"><a href="projeler/kavisli-asma-tavan.html" class="text-amber hover:text-amber-soft">Kavisli tavan</a> · <a href="projeler/led-isik-havuzu.html" class="text-amber hover:text-amber-soft">LED ışık havuzu</a> · <a href="projeler/duvar-nisi.html" class="text-amber hover:text-amber-soft">Duvar nişi proje detayları</a></p>
+        <p class="mt-4 text-ivory/65 text-[16px] leading-relaxed">Antalya'da tamamladığımız işlerden bir seçki. Kategoriye göre filtreleyin; aşağıda üç işin ayrıntılı proje incelemesi var.</p>
       </div>
       <a href="https://www.instagram.com/antaluxyapi" target="_blank" rel="noopener"
          class="inline-flex items-center gap-2 border border-ivory/25 rounded-full px-5 py-2.5 text-sm font-semibold text-ivory hover:border-amber hover:text-amber transition-colors self-start">
@@ -343,7 +453,6 @@
       <button data-filter="asma-tavan" class="filter-btn chip rounded-full px-4 py-2 text-xs font-semibold transition-colors">Asma Tavan</button>
       <button data-filter="isik-havuzu" class="filter-btn chip rounded-full px-4 py-2 text-xs font-semibold transition-colors">Işık Havuzu</button>
       <button data-filter="duvar-nisi" class="filter-btn chip rounded-full px-4 py-2 text-xs font-semibold transition-colors">Duvar Nişi</button>
-      <button data-filter="komple-tadilat" class="filter-btn chip rounded-full px-4 py-2 text-xs font-semibold transition-colors">Komple Tadilat</button>
     </div>
 
     <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -353,6 +462,7 @@
           <span class="absolute top-3 left-3 chip bg-anthracite-deep/80 backdrop-blur rounded-full px-3 py-1 text-[11px] font-semibold">Asma Tavan</span>
         </div>
         <figcaption class="mt-3 text-sm text-ivory/65">Çiçek motifli kavisli asma tavan ve ışıklı duvar nişi uygulaması, Antalya.</figcaption>
+        <a href="projeler/kavisli-asma-tavan.html" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-amber hover:text-amber-soft transition-colors">Detayları gör <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
       </figure>
       <figure class="gallery-tile" data-category="asma-tavan">
         <div class="relative rounded-xl overflow-hidden aspect-[4/5]">
@@ -381,6 +491,7 @@
           <span class="absolute top-3 left-3 chip bg-anthracite-deep/80 backdrop-blur rounded-full px-3 py-1 text-[11px] font-semibold">Işık Havuzu</span>
         </div>
         <figcaption class="mt-3 text-sm text-ivory/65">Oval formda homojen ışık veren gizli LED tavan uygulaması.</figcaption>
+        <a href="projeler/led-isik-havuzu.html" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-amber hover:text-amber-soft transition-colors">Detayları gör <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
       </figure>
       <figure class="gallery-tile" data-category="duvar-nisi">
         <div class="relative rounded-xl overflow-hidden aspect-[4/5]">
@@ -388,6 +499,7 @@
           <span class="absolute top-3 left-3 chip bg-anthracite-deep/80 backdrop-blur rounded-full px-3 py-1 text-[11px] font-semibold">Duvar Nişi</span>
         </div>
         <figcaption class="mt-3 text-sm text-ivory/65">V formlu aydınlatmalı dekoratif duvar nişi.</figcaption>
+        <a href="projeler/duvar-nisi.html" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-amber hover:text-amber-soft transition-colors">Detayları gör <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
       </figure>
       <figure class="gallery-tile" data-category="duvar-nisi">
         <div class="relative rounded-xl overflow-hidden aspect-[4/5]">
@@ -404,6 +516,93 @@
         </a>
       </figure>
     </div>
+
+    <!-- ÖNE ÇIKAN PROJE İNCELEMELERİ -->
+    <div class="mt-14">
+      <div class="max-w-xl mb-7">
+        <h3 class="font-display text-2xl text-ivory">Seçili İşlerin Proje İncelemesi</h3>
+        <p class="mt-2 text-ivory/60 text-sm leading-relaxed">Galerideki bazı işleri uygulama detaylarıyla daha yakından anlattığımız üç dosya.</p>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-5">
+        <a href="projeler/kavisli-asma-tavan.html" class="group card-surface rounded-2xl overflow-hidden hover:border-amber/40 transition-colors">
+          <div class="relative overflow-hidden aspect-[4/3]">
+            <img src="img/hero-tavan-nis.jpg" width="864" height="1087" loading="lazy" decoding="async" alt="Çiçek motifli kavisli asma tavan ve niş projesi" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700">
+          </div>
+          <div class="p-5">
+            <span class="text-amber text-xs font-bold tracking-wide">PROJE DOSYASI 01</span>
+            <h4 class="font-display text-lg text-ivory mt-1.5">Kavisli Asma Tavan & Işıklı Niş</h4>
+            <p class="text-ivory/55 text-sm mt-2 leading-relaxed">Çiçek formunun kalıplanması, LED yerleşimi ve teslim detayları.</p>
+            <span class="mt-3 inline-flex items-center gap-1.5 text-sm font-bold text-amber group-hover:text-amber-soft transition-colors">Projeyi incele <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </div>
+        </a>
+        <a href="projeler/led-isik-havuzu.html" class="group card-surface rounded-2xl overflow-hidden hover:border-amber/40 transition-colors">
+          <div class="relative overflow-hidden aspect-[4/3]">
+            <img src="img/galeri-oval-havuz.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Oval gizli LED ışık havuzu projesi" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700">
+          </div>
+          <div class="p-5">
+            <span class="text-amber text-xs font-bold tracking-wide">PROJE DOSYASI 02</span>
+            <h4 class="font-display text-lg text-ivory mt-1.5">Gizli LED Işık Havuzu Tavan</h4>
+            <p class="text-ivory/55 text-sm mt-2 leading-relaxed">Homojen ışık için form, LED hattı ve yüzey işçiliği nasıl planlandı?</p>
+            <span class="mt-3 inline-flex items-center gap-1.5 text-sm font-bold text-amber group-hover:text-amber-soft transition-colors">Projeyi incele <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </div>
+        </a>
+        <a href="projeler/duvar-nisi.html" class="group card-surface rounded-2xl overflow-hidden hover:border-amber/40 transition-colors">
+          <div class="relative overflow-hidden aspect-[4/3]">
+            <img src="img/galeri-v-nis.jpg" width="531" height="900" loading="lazy" decoding="async" alt="V formlu ışıklı duvar nişi projesi" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700">
+          </div>
+          <div class="p-5">
+            <span class="text-amber text-xs font-bold tracking-wide">PROJE DOSYASI 03</span>
+            <h4 class="font-display text-lg text-ivory mt-1.5">V Formlu Işıklı Duvar Nişi</h4>
+            <p class="text-ivory/55 text-sm mt-2 leading-relaxed">TV ölçüsü, raf aralıkları ve gömme LED kararlarının hikâyesi.</p>
+            <span class="mt-3 inline-flex items-center gap-1.5 text-sm font-bold text-amber group-hover:text-amber-soft transition-colors">Projeyi incele <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KURUCU USTA ================= -->
+<section id="usta" class="py-20 md:py-28 border-t border-anthracite-line bg-anthracite-deep overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-16 items-center">
+    <div>
+      <span class="eyebrow text-amber text-xs font-extrabold tracking-[0.16em] uppercase">Kurucu Usta · Emrah Kaya</span>
+      <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ivory mt-4">İşin Başında Ben Olurum</h2>
+      <p class="mt-5 text-ivory/65 leading-relaxed">12 yılı aşkın süredir Antalya'da alçı, boya ve asma tavan sahalarındayım. Son yıllarda kavisli, ışıklı ve 'sıradan olmayan' tavan ile duvar işlerine odaklandım; Antalux Yapı'yı bireysel müşteriye ve kurumsal şantiyeye aynı disiplini verecek şekilde kurdum.</p>
+      <p class="mt-4 text-ivory/65 leading-relaxed">Keşfi ve ölçüyü kendim yapar, teklifi kalem kalem yazar, kritik uygulamaları bizzat sahnelerim. Fatura, sözleşme ve garanti işin doğal parçasıdır; 'usta tavrı' değil, iş bitene kadar süren bir sorumluluk anlayışı satın alırsınız.</p>
+      <div class="grid sm:grid-cols-3 gap-4 mt-8">
+        <div class="rounded-2xl border border-anthracite-line bg-anthracite-surface px-5 py-4">
+          <p class="font-display text-2xl text-amber-soft">12+</p>
+          <p class="text-ivory/50 text-xs mt-1">Yıl saha deneyimi</p>
+        </div>
+        <div class="rounded-2xl border border-anthracite-line bg-anthracite-surface px-5 py-4">
+          <p class="font-display text-2xl text-amber-soft">300+</p>
+          <p class="text-ivory/50 text-xs mt-1">Tamamlanan iş</p>
+        </div>
+        <div class="rounded-2xl border border-anthracite-line bg-anthracite-surface px-5 py-4">
+          <p class="font-display text-2xl text-amber-soft">40+</p>
+          <p class="text-ivory/50 text-xs mt-1">Şantiye / otel projesi</p>
+        </div>
+      </div>
+      <a href="hakkimda.html" class="inline-flex items-center gap-2 mt-8 text-amber hover:text-amber-soft font-bold transition-colors">
+        Emrah Kaya hakkında daha fazlası <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+    <div class="relative">
+      <div class="rounded-3xl overflow-hidden border border-anthracite-line glow-ring">
+        <img src="img/imza-kavisli-tavan.jpg" width="709" height="900" loading="lazy" decoding="async" alt="Emrah Kaya'nın kaleminden çıkan kavisli asma tavan örneği" class="w-full h-[440px] md:h-[540px] object-cover">
+      </div>
+      <div class="absolute -bottom-6 left-6 right-6 md:left-10 md:right-auto md:max-w-sm rounded-2xl bg-anthracite-surface border border-anthracite-line p-5 shadow-2xl shadow-black/50">
+        <div class="flex items-center gap-3">
+          <span class="w-11 h-11 rounded-full bg-amber/15 border border-amber/40 flex items-center justify-center text-amber font-display font-semibold text-lg shrink-0">EK</span>
+          <div>
+            <p class="text-ivory font-semibold text-sm">Emrah Kaya</p>
+            <p class="text-ivory/50 text-xs">Kurucu Usta · Alçıpan, Tavan & İnce Yapı</p>
+          </div>
+        </div>
+        <p class="text-ivory/65 text-sm mt-3 leading-relaxed">"İşi en iyi anlatan, bitmiş haliyle gurur duyduğum sahadır. O yüzden ölçüyü benden başkası almaz."</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -411,8 +610,8 @@
 <section class="py-20 md:py-28 bg-ivory text-ink">
   <div class="max-w-7xl mx-auto px-5 md:px-8">
     <div class="max-w-2xl mb-16">
-      <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ink">Çalışma Sürecimiz</h2>
-      <p class="mt-4 text-ink/65 text-[16px] leading-relaxed">Keşiften teslime, dört net adım. Her aşamada ne olacağını baştan bilirsiniz.</p>
+      <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ink">İş Nasıl İlerliyor?</h2>
+      <p class="mt-4 text-ink/65 text-[16px] leading-relaxed">Keşfi ben yaparım, teklifi ben yazarım, işi ben teslim ederim. Aradaki her adımı size baştan anlatırım; işin sürprizi yalnızca ortaya çıkan görüntüde kalır.</p>
     </div>
 
     <div class="relative grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-6">
@@ -420,27 +619,27 @@
 
       <div class="relative">
         <div class="w-12 h-12 rounded-full bg-ink text-ivory flex items-center justify-center font-display text-lg relative z-10">1</div>
-        <i data-lucide="compass" class="w-5 h-5 text-ink/40 mt-4"></i>
-        <h3 class="font-display text-lg text-ink mt-2">Keşif & Tasarım Seçimi</h3>
-        <p class="text-ink/60 text-sm mt-2 leading-relaxed">Yerinde ölçüm ve gerçek proje örnekleri üzerinden form / ışık tasarımını birlikte belirleriz.</p>
+        <i data-lucide="phone-call" class="w-5 h-5 text-ink/40 mt-4"></i>
+        <h3 class="font-display text-lg text-ink mt-2">Önce Sizi Dinlerim</h3>
+        <p class="text-ink/60 text-sm mt-2 leading-relaxed">WhatsApp ya da telefondan ihtiyacınızı alırım. Fotoğraf ve yaklaşık ölçüyle ulaşırsanız, işin türüne göre ön bilgiyi ve keşif gününü aynı gün netleştiririm.</p>
       </div>
       <div class="relative">
         <div class="w-12 h-12 rounded-full bg-ink text-ivory flex items-center justify-center font-display text-lg relative z-10">2</div>
-        <i data-lucide="file-check-2" class="w-5 h-5 text-ink/40 mt-4"></i>
-        <h3 class="font-display text-lg text-ink mt-2">Net Fiyatlandırma & Sözleşme</h3>
-        <p class="text-ink/60 text-sm mt-2 leading-relaxed">Metraja dayalı, faturalı ve yazılı sözleşmeli teklif; sürpriz maliyet yok.</p>
+        <i data-lucide="ruler" class="w-5 h-5 text-ink/40 mt-4"></i>
+        <h3 class="font-display text-lg text-ink mt-2">Yerinde Ölçü, Örneklerle Tasarım</h3>
+        <p class="text-ink/60 text-sm mt-2 leading-relaxed">Randevuya metremi bırakır, tavanı, duvarı ve ışık durumunu yerinde görürüm. Beğendiğiniz örnek işlerden açar, formu mekânınıza göre birlikte oturturuz.</p>
       </div>
       <div class="relative">
         <div class="w-12 h-12 rounded-full bg-ink text-ivory flex items-center justify-center font-display text-lg relative z-10">3</div>
-        <i data-lucide="hammer" class="w-5 h-5 text-ink/40 mt-4"></i>
-        <h3 class="font-display text-lg text-ink mt-2">Tozsuz / Titiz Uygulama</h3>
-        <p class="text-ink/60 text-sm mt-2 leading-relaxed">Mekanı koruyarak, tertipli ve kontrollü şantiye disipliniyle uygularız.</p>
+        <i data-lucide="file-check-2" class="w-5 h-5 text-ink/40 mt-4"></i>
+        <h3 class="font-display text-lg text-ink mt-2">Kalem Kalem Yazılı Teklif</h3>
+        <p class="text-ink/60 text-sm mt-2 leading-relaxed">Metraja dayalı işçilik ve malzeme listesini kalem kalem yazarım. Onayınızdan sonra sözleşmeyi ve faturayı düzenlerim; söylediğim fiyatın dışına çıkılmaz.</p>
       </div>
       <div class="relative">
         <div class="w-12 h-12 rounded-full bg-ink text-ivory flex items-center justify-center font-display text-lg relative z-10">4</div>
-        <i data-lucide="check-circle-2" class="w-5 h-5 text-ink/40 mt-4"></i>
-        <h3 class="font-display text-lg text-ink mt-2">Kusursuz Teslim & Destek</h3>
-        <p class="text-ink/60 text-sm mt-2 leading-relaxed">Birlikte son kontrol yapar, garanti kapsamını teslim eder, sonrasında da yanınızda oluruz.</p>
+        <i data-lucide="shield-check" class="w-5 h-5 text-ink/40 mt-4"></i>
+        <h3 class="font-display text-lg text-ink mt-2">Tertipli Saha, Temiz Teslim</h3>
+        <p class="text-ink/60 text-sm mt-2 leading-relaxed">Mekânı korur, verdiğim tarihte teslim ederim. Birlikte son kontrol yapar, garanti kapsamını elden iletirim; sonrasında da telefonuma ulaşabilirsiniz.</p>
       </div>
     </div>
   </div>
@@ -478,16 +677,74 @@
   </div>
 </section>
 
-<!-- ================= TEKLİF FORMU ================= -->
+<!-- ================= DEĞERLENDİRMELER ================= -->
+<section id="degerlendirmeler" class="py-20 md:py-28 border-t border-anthracite-line bg-anthracite-surface/40">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="max-w-2xl mb-12">
+      <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ivory">Müşterilerimiz Bizi Nasıl Anlatıyor?</h2>
+      <p class="mt-4 text-ivory/65 text-[16px] leading-relaxed">İşimiz bittiğinde ev sahibiyle el sıkışır, garantiyi elden teslim ederiz. Beğenen müşterilerimizin çoğu bu deneyimi Google yorumuyla da paylaşıyor; siz de iş sonrası değerlendirmenizle bir sonraki komşunuza yol gösterebilirsiniz.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="card-surface rounded-2xl p-7">
+        <div class="flex items-center gap-1 text-amber">
+          <i data-lucide="star" class="w-4 h-4 fill-amber"></i><i data-lucide="star" class="w-4 h-4 fill-amber"></i><i data-lucide="star" class="w-4 h-4 fill-amber"></i><i data-lucide="star" class="w-4 h-4 fill-amber"></i><i data-lucide="star" class="w-4 h-4 fill-amber"></i>
+        </div>
+        <h3 class="font-display text-lg text-ivory mt-4">Google'da Bizi Değerlendirin</h3>
+        <p class="text-ivory/60 text-sm mt-3 leading-relaxed">Antalux Yapı adına yaptığımız işten memnun kaldıysanız, 30 saniyelik bir yorum ile Google'daki görünürlüğümüze katkı verin. Yorumunuz bize hem geri bildirim hem de yeni komşularımıza güven olur.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Antalux+Yap%C4%B1+Antalya" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2 rounded-full px-5 py-2.5 mt-5 text-sm font-semibold transition-colors">
+          <i data-lucide="external-link" class="w-4 h-4"></i> Google'da Değerlendir
+        </a>
+      </div>
+      <div class="card-surface rounded-2xl p-7">
+        <div class="w-11 h-11 rounded-xl bg-amber/15 border border-amber/30 flex items-center justify-center">
+          <i data-lucide="file-text" class="w-5 h-5 text-amber"></i>
+        </div>
+        <h3 class="font-display text-lg text-ivory mt-4">Yazılı Kapsam, Sürprizsiz Fiyat</h3>
+        <p class="text-ivory/60 text-sm mt-3 leading-relaxed">Yorumlarda en çok tekrarlanan cümle: "Fiyat neyse o çıktı." Metrajlı teklif, sözleşme ve fatura sayesinde işin ortasında ek maliyet çıkmaz.</p>
+      </div>
+      <div class="card-surface rounded-2xl p-7">
+        <div class="w-11 h-11 rounded-xl bg-amber/15 border border-amber/30 flex items-center justify-center">
+          <i data-lucide="sparkles" class="w-5 h-5 text-amber"></i>
+        </div>
+        <h3 class="font-display text-lg text-ivory mt-4">Temiz Saha, Zamanında Teslim</h3>
+        <p class="text-ivory/60 text-sm mt-3 leading-relaxed">Sahayı korur, molozu toplar, verdiğim tarihte işi teslim ederim. Ev sahibinin iş bitiminde 'burada çalışıldığı belli olmuyor' demesi en sevdiğim övgüdür.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= İLETİŞİM ================= -->
 <section id="iletisim" class="py-20 md:py-28 border-t border-anthracite-line">
-  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-[0.85fr_1.15fr] gap-14">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-[1fr_1fr] gap-12">
     <div>
-      <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ivory">Projenizi Konuşalım</h2>
-      <p class="mt-4 text-ivory/65 text-[16px] leading-relaxed max-w-md">
-        Formu doldurun, bilgileriniz WhatsApp üzerinden doğrudan bize düzenli bir mesaj olarak iletilsin. Antalya ve tüm ilçelerinde ücretsiz keşfe geliyoruz.
+      <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ivory">İşe Nasıl Başlarız?</h2>
+      <p class="mt-4 text-ivory/65 text-[16px] leading-relaxed max-w-lg">
+        En kestirme yol WhatsApp: mekânın fotoğrafını ve yaklaşık ölçüyü atın, aynı gün ön bilgi vereyim. Yerinde keşif ve metraj sonrası yazılı teklifi kalem kalem iletirim.
       </p>
 
-      <div class="mt-9 space-y-4">
+      <div class="mt-8 rounded-2xl bg-gradient-to-br from-amber/20 via-anthracite-surface to-anthracite-surface border border-amber/40 p-7">
+        <div class="flex items-center gap-4">
+          <span class="w-12 h-12 rounded-full bg-amber text-anthracite-deep flex items-center justify-center shrink-0">
+            <i data-lucide="message-circle" class="w-6 h-6"></i>
+          </span>
+          <div>
+            <p class="text-ivory font-display text-xl">WhatsApp'tan Yazın</p>
+            <p class="text-ivory/60 text-sm mt-0.5">Ortalama yanıt süresi: iş saatleri içinde</p>
+          </div>
+        </div>
+        <p class="text-ivory/65 text-sm mt-4 leading-relaxed">Telefonla konuşmak yerine yazılı ilerlemeyi tercih ederseniz WhatsApp, fiyat ve keşif tarihi bilgisini kayıt altında tutmanızı da sağlar.</p>
+        <div class="flex flex-wrap gap-2.5 mt-5">
+          <a href="https://wa.me/905439712550?text=Merhaba%2C%20asma%20tavan%20ke%C5%9Fif%20istedi%C4%9Fim." target="_blank" rel="noopener" class="chip rounded-full px-4 py-2 text-xs font-semibold bg-anthracite-surface2 hover:border-amber/50 transition-colors border border-transparent">Asma Tavan & LED</a>
+          <a href="https://wa.me/905439712550?text=Merhaba%2C%20duvar%20ni%C5%9Fi%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="chip rounded-full px-4 py-2 text-xs font-semibold bg-anthracite-surface2 hover:border-amber/50 transition-colors border border-transparent">Duvar Nişi</a>
+          <a href="https://wa.me/905439712550?text=Merhaba%2C%20komple%20tadilat%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="chip rounded-full px-4 py-2 text-xs font-semibold bg-anthracite-surface2 hover:border-amber/50 transition-colors border border-transparent">Komple Tadilat</a>
+          <a href="https://wa.me/905439712550?text=Merhaba%2C%20%C5%9Fantiye%20ta%C5%9Feronlu%C4%9Fu%20i%C3%A7in%20proje%20bilgisi%20payla%C5%9Fmak%20istiyorum." target="_blank" rel="noopener" class="chip rounded-full px-4 py-2 text-xs font-semibold bg-anthracite-surface2 hover:border-amber/50 transition-colors border border-transparent">Şantiye / Taşeronluk</a>
+        </div>
+        <a href="https://wa.me/905439712550?text=Merhaba%2C%20web%20sitenizden%20yaz%C4%B1yorum." target="_blank" rel="noopener" class="btn-primary mt-6 w-full rounded-full py-3.5 text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+          <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp ile Başlayın
+        </a>
+      </div>
+
+      <div class="mt-6 space-y-4">
         <a href="tel:+905439712550" class="flex items-center gap-4 card-surface rounded-xl px-5 py-4 hover:border-amber/40 transition-colors">
           <span class="w-10 h-10 rounded-full bg-anthracite-surface2 flex items-center justify-center shrink-0">
             <i data-lucide="phone" class="w-[18px] h-[18px] text-amber"></i>
@@ -495,15 +752,6 @@
           <div>
             <p class="text-ivory/50 text-xs">Hemen Arayın</p>
             <p class="text-ivory font-semibold text-[15px]">0543 971 25 50</p>
-          </div>
-        </a>
-        <a href="https://wa.me/905439712550" target="_blank" rel="noopener" class="flex items-center gap-4 card-surface rounded-xl px-5 py-4 hover:border-amber/40 transition-colors">
-          <span class="w-10 h-10 rounded-full bg-anthracite-surface2 flex items-center justify-center shrink-0">
-            <i data-lucide="message-circle" class="w-[18px] h-[18px] text-amber"></i>
-          </span>
-          <div>
-            <p class="text-ivory/50 text-xs">WhatsApp</p>
-            <p class="text-ivory font-semibold text-[15px]">+90 543 971 25 50</p>
           </div>
         </a>
         <a href="mailto:antaluxyapi@gmail.com" class="flex items-center gap-4 card-surface rounded-xl px-5 py-4 hover:border-amber/40 transition-colors">
@@ -519,6 +767,11 @@
     </div>
 
     <form id="quote-form" class="card-surface rounded-2xl p-6 md:p-9">
+      <div class="mb-6 pb-5 border-b border-anthracite-line">
+        <p class="text-amber text-[11px] font-extrabold tracking-[0.14em] uppercase">Detaylı Teklif İçin Form</p>
+        <h3 class="font-display text-xl text-ivory mt-1.5">Yazılı teklif mi istersiniz?</h3>
+        <p class="text-ivory/55 text-sm mt-2 leading-relaxed">Formu doldurduğunuzda bilgileriniz WhatsApp üzerinden bana düzenli bir mesaj olarak ulaşır; keşif gününü birlikte belirleriz. Hızlı bir soru için soldaki WhatsApp kutusu daha pratiktir.</p>
+      </div>
       <div class="grid sm:grid-cols-2 gap-5">
         <div class="sm:col-span-2">
           <label class="block text-ivory/70 text-sm mb-2">Müşteri Tipi</label>
@@ -582,11 +835,44 @@
   </div>
 </section>
 
+<!-- ================= REHBER ================= -->
+<section id="rehber" class="py-20 md:py-28 border-t border-anthracite-line bg-anthracite-surface/40">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div class="max-w-2xl">
+        <h2 class="font-display text-3xl md:text-[2.5rem] leading-tight text-ivory">İşe Karar Vermeden Önce</h2>
+        <p class="mt-4 text-ivory/65 text-[16px] leading-relaxed">Asma tavan ve tadilatla ilgili en sık sorulan soruları saha deneyimimden örneklerle anlattığım kısa rehberler.</p>
+      </div>
+      <a href="rehber/index.html" class="inline-flex items-center gap-2 text-amber hover:text-amber-soft font-bold transition-colors shrink-0">Tüm rehberler <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <a href="rehber/asma-tavan-cesitleri-nelerdir.html" class="group card-surface rounded-2xl p-7 hover:border-amber/40 transition-colors flex flex-col">
+        <span class="text-amber text-xs font-extrabold tracking-wide">REHBER 01</span>
+        <h3 class="font-display text-xl text-ivory mt-3 group-hover:text-amber-soft transition-colors">Asma Tavan Çeşitleri Nelerdir?</h3>
+        <p class="text-ivory/55 text-sm mt-2 leading-relaxed flex-1">Kutu formdan kavisli ve ışıklı tavanlara; hangi mekâna hangi tip uygun?</p>
+        <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-amber">Oku <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+      <a href="rehber/alcipan-asma-tavan-fiyati.html" class="group card-surface rounded-2xl p-7 hover:border-amber/40 transition-colors flex flex-col">
+        <span class="text-amber text-xs font-extrabold tracking-wide">REHBER 02</span>
+        <h3 class="font-display text-xl text-ivory mt-3 group-hover:text-amber-soft transition-colors">Asma Tavan Fiyatı Neye Göre Belirlenir?</h3>
+        <p class="text-ivory/55 text-sm mt-2 leading-relaxed flex-1">Teklifime giren kalemleri tek tek açıklıyorum: alan, form, ışık ve işçilik.</p>
+        <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-amber">Oku <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+      <a href="rehber/duvar-nisi-tv-unitesi-rehberi.html" class="group card-surface rounded-2xl p-7 hover:border-amber/40 transition-colors flex flex-col">
+        <span class="text-amber text-xs font-extrabold tracking-wide">REHBER 03</span>
+        <h3 class="font-display text-xl text-ivory mt-3 group-hover:text-amber-soft transition-colors">Duvar Nişi ve TV Ünitesinde Dikkat Edilecekler</h3>
+        <p class="text-ivory/55 text-sm mt-2 leading-relaxed flex-1">Ölçü, LED rengi ve raf derinliği; niş yaptırmadan önce bilmeniz gerekenler.</p>
+        <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-amber">Oku <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= FOOTER ================= -->
 <footer class="bg-anthracite-deep border-t border-anthracite-line pt-16 pb-8">
   <div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-[1.2fr_0.8fr_0.8fr_1fr] gap-10">
     <div>
-      <a href="#hero" class="flex items-center gap-2.5 mb-4">
+      <a href="index.html" class="flex items-center gap-2.5 mb-4">
         <img src="img/logo.png" width="150" height="150" alt="Antalux Yapı logosu" class="w-10 h-10 rounded-full">
         <span class="font-display text-xl text-ivory">Antalux <span class="text-amber">Yapı</span></span>
       </a>
@@ -609,14 +895,18 @@
     <div>
       <h4 class="text-ivory font-semibold text-sm mb-4">Hizmet Bölgesi</h4>
       <div class="flex flex-wrap gap-2">
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Muratpaşa</span>
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Konyaaltı</span>
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Kepez</span>
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Döşemealtı</span>
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Lara</span>
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Aksu</span>
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Kemer</span>
-        <span class="chip rounded-full px-3 py-1 text-[11px]">Alanya</span>
+        <a href="bolgeler/muratpasa.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Muratpaşa</a>
+        <a href="bolgeler/konyaalti.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Konyaaltı</a>
+        <a href="bolgeler/kepez.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Kepez</a>
+        <a href="bolgeler/dosemealti.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Döşemealtı</a>
+        <a href="bolgeler/lara.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Lara</a>
+        <a href="bolgeler/aksu.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Aksu</a>
+        <a href="bolgeler/kemer.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Kemer</a>
+        <a href="bolgeler/alanya.html" class="chip rounded-full px-3 py-1 text-[11px] hover:text-amber transition-colors">Alanya</a>
+      </div>
+      <div class="mt-5 space-y-1">
+        <a href="rehber/index.html" class="block text-ivory/50 hover:text-amber transition-colors text-xs">Rehber Yazıları</a>
+        <a href="hakkimda.html" class="block text-ivory/50 hover:text-amber transition-colors text-xs">Usta Hakkında: Emrah Kaya</a>
       </div>
     </div>
 

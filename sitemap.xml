@@ -2,14 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://antaluxyapi.com.tr/</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-09-05</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://antaluxyapi.com.tr/hizmetler/asma-tavan.html</loc><lastmod>2026-09-03</lastmod></url>
-  <url><loc>https://antaluxyapi.com.tr/hizmetler/duvar-nisi.html</loc><lastmod>2026-09-03</lastmod></url>
-  <url><loc>https://antaluxyapi.com.tr/hizmetler/komple-tadilat.html</loc><lastmod>2026-09-03</lastmod></url>
-  <url><loc>https://antaluxyapi.com.tr/hizmetler/santiye-taseronluk.html</loc><lastmod>2026-09-03</lastmod></url>
-  <url><loc>https://antaluxyapi.com.tr/projeler/kavisli-asma-tavan.html</loc><lastmod>2026-09-03</lastmod></url>
-  <url><loc>https://antaluxyapi.com.tr/projeler/led-isik-havuzu.html</loc><lastmod>2026-09-03</lastmod></url>
-  <url><loc>https://antaluxyapi.com.tr/projeler/duvar-nisi.html</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/asma-tavan.html</loc><lastmod>2026-09-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/duvar-nisi.html</loc><lastmod>2026-09-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/komple-tadilat.html</loc><lastmod>2026-09-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/hizmetler/santiye-taseronluk.html</loc><lastmod>2026-09-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/projeler/kavisli-asma-tavan.html</loc><lastmod>2026-09-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/projeler/led-isik-havuzu.html</loc><lastmod>2026-09-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/projeler/duvar-nisi.html</loc><lastmod>2026-09-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/muratpasa.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/konyaalti.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/kepez.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/dosemealti.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/lara.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/aksu.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/kemer.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/alanya.html</loc><lastmod>2026-09-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/index.html</loc><lastmod>2026-09-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/asma-tavan-cesitleri-nelerdir.html</loc><lastmod>2026-09-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/alcipan-asma-tavan-fiyati.html</loc><lastmod>2026-09-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/duvar-nisi-tv-unitesi-rehberi.html</loc><lastmod>2026-09-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/hakkimda.html</loc><lastmod>2026-09-05</lastmod><priority>0.6</priority></url>
 </urlset>
