@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/index.html/", "destination": "/", "permanent": true },
+
+    { "source": "/rehber", "destination": "/rehber/index.html", "permanent": true },
+    { "source": "/rehber/", "destination": "/rehber/index.html", "permanent": true },
+
+    { "source": "/hakkimda.html/", "destination": "/hakkimda.html", "permanent": true },
+    { "source": "/hizmetler/:file.html/", "destination": "/hizmetler/:file.html", "permanent": true },
+    { "source": "/projeler/:file.html/", "destination": "/projeler/:file.html", "permanent": true },
+    { "source": "/bolgeler/:file.html/", "destination": "/bolgeler/:file.html", "permanent": true },
+    { "source": "/rehber/:file.html/", "destination": "/rehber/:file.html", "permanent": true }
+  ]
+}
