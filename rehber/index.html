@@ -166,6 +166,11 @@
   }
   btns.forEach(function(b){ b.addEventListener('click',function(){ btns.forEach(function(x){x.classList.remove('is-active');}); b.classList.add('is-active'); activeCat=b.getAttribute('data-cat'); applyFilter(); }); });
   if(searchEl){ searchEl.addEventListener('input', applyFilter); }
+  var params=new URLSearchParams(window.location.search);
+  var initCat=params.get('cat');
+  if(initCat){
+    btns.forEach(function(b){ if(b.getAttribute('data-cat')===initCat){ b.click(); } });
+  }
 })();
 </script>
 </body>
