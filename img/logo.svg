@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Antalux Yapı Rehberi Monogram">
+  <rect width="120" height="120" rx="28" fill="#0A0F18"/>
+  <rect x="6" y="6" width="108" height="108" rx="23" fill="none" stroke="#2A3346" stroke-width="2"/>
+  <path d="M30 88V52C30 35.43 43.43 22 60 22C76.57 22 90 35.43 90 52V88" fill="none" stroke="#D7A44E" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M43 88V54C43 44.61 50.61 37 60 37C69.39 37 77 44.61 77 54V88" fill="none" stroke="#F0C878" stroke-width="2" stroke-opacity=".65"/>
+  <line x1="22" y1="88" x2="98" y2="88" stroke="#D7A44E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60" y1="22" x2="60" y2="88" stroke="#D7A44E" stroke-width="1.5" stroke-dasharray="3 4" stroke-opacity=".7"/>
+  <circle cx="60" cy="54" r="4" fill="#D7A44E"/>
+</svg>
