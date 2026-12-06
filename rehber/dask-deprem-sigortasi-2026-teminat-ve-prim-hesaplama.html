@@ -97,7 +97,7 @@
         <ul class="toc-list">
           <li><a href="#giris">1. Temel Yaklaşım &amp; Kapsam</a></li>
           <li><a href="#analiz">2. Karşılaştırma &amp; Teknik Veriler</a></li>
-          
+          <li><a href="#arac">İnteraktif Hesaplayıcı</a></li>
           <li><a href="#hatalar">3. Sık Yapılan Hatalar</a></li>
           <li><a href="#kontrol">4. Adım Adım Kontrol Listesi</a></li>
           <li><a href="#bolgesel">5. Bölgesel &amp; Mevsimsel Notlar</a></li>
@@ -135,6 +135,18 @@
         </section>
 
         
+<div class="calc-card" id="arac">
+  <div class="calc-grid">
+    <div>
+      <div class="calc-field"><label for="dk-m2">Brüt Daire Alanı (m²)</label><input id="dk-m2" type="number" min="25" max="600" value="120"></div>
+      <div class="calc-field"><label for="dk-type">Yapı Tarzı (Aralık 2026)</label><select id="dk-type"><option value="12491">Betonarme (12.491 TL/m²)</option><option value="8327">Diğer / Yığma (8.327 TL/m²)</option></select></div>
+    </div>
+    <div class="calc-output" aria-live="polite">
+      <div class="calc-stats"><div class="calc-stat"><span>DASK Poliçe Teminatı</span><b id="dk-cov">1.498.920 ₺</b></div><div class="calc-stat"><span>%2 Muafiyet Tutarı</span><b id="dk-ded">29.978 ₺</b></div></div>
+      <ul class="calc-breakdown"><li><span>Azami Tavan Kontrolü</span><strong id="dk-cap">Tavan Altında (Max 2.648.084 ₺)</strong></li><li><span>Tahmini Yıllık Prim Bandı</span><strong id="dk-prem">~1.400 – 3.200 ₺ (Risk Bölgesine Göre)</strong></li></ul>
+    </div>
+  </div>
+</div><div class="citation-box" style="margin-top:14px"><strong>Bu Hesaplayıcıyı Sitene Ekle (Ücretsiz Embed):</strong> Emlak veya yapı blogunuzda ücretsiz kullanmak için aşağıdaki kodu ekleyebilirsiniz:<br><code style="display:block;margin-top:8px;padding:8px 10px;background:#0A0F18;border-radius:6px;font-size:12px;overflow-x:auto">&lt;iframe src="https://antaluxyapi.com.tr/rehber/dask-deprem-sigortasi-2026-teminat-ve-prim-hesaplama?embed=1#arac" width="100%" height="340" style="border:0;border-radius:12px" loading="lazy" title="DASK Zorunlu Deprem Sigortası 2026: m² Birim Bedeli, Azami Teminat ve Hasar Süreci"&gt;&lt;/iframe&gt;</code></div>
 
         <section id="hatalar" class="section-block">
           <h2>3. En Sık Yapılan Hatalar ve Kaçınma Yolları</h2>
@@ -224,7 +236,7 @@
             <a class="guide-card" href="/rehber/istanbul-iski-su-aboneligi-ve-igdas-islemleri"><div class="guide-meta"><span class="badge">İlçe &amp; Yaşam</span></div><h3>2026 İstanbul İSKİ Su ve İGDAŞ Doğalgaz Aboneliği Açma, Devir ve Ücret Rehberi</h3><div class="guide-foot"><span>Oku</span><span>→</span></div></a>
             <a class="guide-card" href="/rehber/ankara-aski-su-aboneligi-ve-baskentgaz-islemleri"><div class="guide-meta"><span class="badge">İlçe &amp; Yaşam</span></div><h3>2026 Ankara ASKİ Su ve Başkentgaz Doğalgaz Aboneliği, Tarife ve Güvence Rehberi</h3><div class="guide-foot"><span>Oku</span><span>→</span></div></a>
             <a class="guide-card" href="/rehber/izmir-izsu-su-aboneligi-ve-izmirgaz-islemleri"><div class="guide-meta"><span class="badge">İlçe &amp; Yaşam</span></div><h3>2026 İzmir İZSU Su ve İzmirgaz Doğalgaz Aboneliği, Tarife ve İndirim Rehberi</h3><div class="guide-foot"><span>Oku</span><span>→</span></div></a>
-            <a class="guide-card" href="/rehber/antalya-iskan-nedir-nasil-sorgulanir"><div class="guide-meta"><span class="badge">Emlak &amp; İmar</span></div><h3>Antalya’da İskan (Yapı Kullanma İzni) Nedir, Nasıl Sorgulanır? İskansız Ev Alınır mı?</h3><div class="guide-foot"><span>Oku</span><span>→</span></div></a>
+            <a class="guide-card" href="/rehber/emlak-vergisi-rayic-bedel-ve-deger-artis-kazanci-2026"><div class="guide-meta"><span class="badge">Emlak &amp; İmar</span></div><h3>2026 Emlak Vergisi, Rayiç Bedel Alt Sınırı ve 5 Yıl Değer Artış Kazancı Vergisi</h3><div class="guide-foot"><span>Oku</span><span>→</span></div></a>
           </div>
         </section>
       </article>
@@ -258,6 +270,15 @@
   var t=document.getElementById('menu-toggle'), m=document.getElementById('mobile-menu');
   if(t&&m){ t.addEventListener('click',function(){ m.classList.toggle('open'); t.setAttribute('aria-expanded',m.classList.contains('open')?'true':'false'); }); }
   
+var dkm=document.getElementById('dk-m2'), dkt=document.getElementById('dk-type');
+function upDK(){var m=Math.max(25,parseFloat(dkm.value)||120), r=parseFloat(dkt.value)||12491;
+var raw=m*r, cov=Math.min(2648084, raw), ded=Math.round(cov*0.02);
+document.getElementById('dk-cov').textContent=cov.toLocaleString('tr-TR')+' ₺';
+document.getElementById('dk-ded').textContent=ded.toLocaleString('tr-TR')+' ₺';
+document.getElementById('dk-cap').textContent=raw>2648084?'Tavan Sınırına Takıldı (2.648.084 ₺)':'Tavan Altında (Max 2.648.084 ₺)';
+document.getElementById('dk-prem').textContent='~'+Math.round(cov*0.0009).toLocaleString('tr-TR')+' – '+Math.round(cov*0.0022).toLocaleString('tr-TR')+' ₺';}
+dkm.addEventListener('input',upDK); dkt.addEventListener('change',upDK); upDK();
+if(location.search.indexOf('embed=1')!==-1){var hd=document.querySelector('.site-header'),ft=document.querySelector('.site-footer'),cb=document.querySelector('.crumb-wrap');if(hd)hd.style.display='none';if(ft)ft.style.display='none';if(cb)cb.style.display='none';}
 })();
 </script>
 </body>

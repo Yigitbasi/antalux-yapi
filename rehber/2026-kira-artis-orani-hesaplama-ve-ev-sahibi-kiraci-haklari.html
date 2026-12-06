@@ -84,7 +84,7 @@
         <span><strong>Okuma Süresi:</strong> ~6–8 dk</span>
       </div>
       <div class="facts">
-        <div class="fact"><b>Artış Üst Sınırı</b><span>12 Aylık TÜFE Ortalaması</span></div>
+        <div class="fact"><b>Aralık 2026 TÜFE Tavanı</b><span>%31,13 (3 Ara. TÜİK)</span></div>
         <div class="fact"><b>Kira Tespit Hakkı</b><span>5. Yıl Sonunda</span></div>
         <div class="fact"><b>Sebepsiz Tahliye</b><span>10 Uzama Yılı + 1 Yıl</span></div>
         <div class="fact"><b>Arabuluculuk</b><span>Dava Öncesi Zorunlu</span></div>
@@ -97,7 +97,7 @@
         <ul class="toc-list">
           <li><a href="#giris">1. Temel Yaklaşım &amp; Kapsam</a></li>
           <li><a href="#analiz">2. Karşılaştırma &amp; Teknik Veriler</a></li>
-          
+          <li><a href="#arac">İnteraktif Hesaplayıcı</a></li>
           <li><a href="#hatalar">3. Sık Yapılan Hatalar</a></li>
           <li><a href="#kontrol">4. Adım Adım Kontrol Listesi</a></li>
           <li><a href="#bolgesel">5. Bölgesel &amp; Mevsimsel Notlar</a></li>
@@ -135,6 +135,18 @@
         </section>
 
         
+<div class="calc-card" id="arac">
+  <div class="calc-grid">
+    <div>
+      <div class="calc-field"><label for="k-cur">Mevcut Aylık Kira (₺)</label><input id="k-cur" type="number" min="1000" step="500" value="25000"></div>
+      <div class="calc-field"><label for="k-rate">TÜFE 12 Aylık Oran (%) — Ara. 2026: 31.13</label><input id="k-rate" type="number" min="1" max="150" step="0.01" value="31.13"></div>
+    </div>
+    <div class="calc-output" aria-live="polite">
+      <div class="calc-stats"><div class="calc-stat"><span>Yeni Aylık Kira</span><b id="k-new">32.783 ₺</b></div><div class="calc-stat"><span>Aylık Artış Tutarı</span><b id="k-diff">+7.783 ₺</b></div></div>
+      <ul class="calc-breakdown"><li><span>12 Aylık Toplam Kira</span><strong id="k-yr">393.390 ₺</strong></li><li><span>Yasal Tavan Dayanağı</span><strong>6098 TBK · 12 Aylık TÜFE</strong></li></ul>
+    </div>
+  </div>
+</div><div class="citation-box" style="margin-top:14px"><strong>Bu Hesaplayıcıyı Sitene Ekle (Ücretsiz Embed):</strong> Emlak veya yapı blogunuzda ücretsiz kullanmak için aşağıdaki kodu ekleyebilirsiniz:<br><code style="display:block;margin-top:8px;padding:8px 10px;background:#0A0F18;border-radius:6px;font-size:12px;overflow-x:auto">&lt;iframe src="https://antaluxyapi.com.tr/rehber/2026-kira-artis-orani-hesaplama-ve-ev-sahibi-kiraci-haklari?embed=1#arac" width="100%" height="340" style="border:0;border-radius:12px" loading="lazy" title="2026 Kira Artış Oranı Hesaplama, 5 Yıl Kira Tespit Davası ve Kiracı Hakları"&gt;&lt;/iframe&gt;</code></div>
 
         <section id="hatalar" class="section-block">
           <h2>3. En Sık Yapılan Hatalar ve Kaçınma Yolları</h2>
@@ -258,6 +270,14 @@
   var t=document.getElementById('menu-toggle'), m=document.getElementById('mobile-menu');
   if(t&&m){ t.addEventListener('click',function(){ m.classList.toggle('open'); t.setAttribute('aria-expanded',m.classList.contains('open')?'true':'false'); }); }
   
+var kc=document.getElementById('k-cur'), kr=document.getElementById('k-rate');
+function upK(){var c=Math.max(1000,parseFloat(kc.value)||25000), r=Math.max(0,parseFloat(kr.value)||31.13);
+var nw=Math.round(c*(1+r/100)), df=nw-c;
+document.getElementById('k-new').textContent=nw.toLocaleString('tr-TR')+' ₺';
+document.getElementById('k-diff').textContent='+'+df.toLocaleString('tr-TR')+' ₺';
+document.getElementById('k-yr').textContent=(nw*12).toLocaleString('tr-TR')+' ₺';}
+kc.addEventListener('input',upK); kr.addEventListener('input',upK); upK();
+if(location.search.indexOf('embed=1')!==-1){var hd=document.querySelector('.site-header'),ft=document.querySelector('.site-footer'),cb=document.querySelector('.crumb-wrap');if(hd)hd.style.display='none';if(ft)ft.style.display='none';if(cb)cb.style.display='none';}
 })();
 </script>
 </body>

@@ -3,6 +3,7 @@
 > Independent, ad-free Turkish & English knowledge portal for Architecture, Building Physics, Climate Engineering (TS 825 / MGM), Renovation Cost Indexes (TÜİK / TCMB), Housing Law, and Urban Transformation across Antalya, Istanbul, Ankara, Izmir, and Turkey.
 
 ## Core Data & Linkable Research Pages
+- [Aralık 2026 Canlı Kira Artış Oranı (%31,13) ve Konut Endeksleri](https://antaluxyapi.com.tr/guncel-kira-artis-orani-ve-konut-endeksi-2026): Monthly live index update with December 2026 TÜİK 12-month CPI rent cap (31.13%), interactive rent calculator, TCMB Oct 2026 KFE, and DASK Dec 2026.
 - [2026 4 Büyük Şehir Konut, İklim ve Maliyet Kıyaslaması](https://antaluxyapi.com.tr/4-buyuk-sehir-konut-iklim-ve-maliyet-kiyaslamasi-2026): Verified TCMB Oct 2026 House Price Index (+21.1% TR, +24.8% Istanbul, +22.7% Ankara, +21.8% Antalya TR61, +17.9% Izmir), DASK Dec 2026 rates (12,491 TL/m², max 2,648,084 TL), 2026 Urban Transformation rent support (8,000 TL/mo Istanbul; 6,500 TL/mo Ankara/Izmir/Antalya), TS 825 climate zones & MGM HDD/CDD, and İSKİ/ASKİ/İZSU/ASAT tariffs.
 - [2026 Antalya İlçe Bazlı Tadilat & Yapı Maliyet Endeksi](https://antaluxyapi.com.tr/antalya-tadilat-ve-yapi-maliyet-endeksi-2026): TÜİK Sept 2026 Construction Cost Index (+30.80% YoY), 8 Antalya district multipliers, EPDK 2026 electricity & ASAT tariffs.
 - [Yazdırılabilir Kontrol Listeleri & Sözleşme Şablonları](https://antaluxyapi.com.tr/sablonlar): Printable A4 checklists for renovation contracts, apartment handover, earthquake/moisture pre-inspection, and rental inventory.
@@ -20,7 +21,10 @@
 - [Antalya İklimlendirme, Klima BTU Hesaplayıcı ve Pasif Soğutma](https://antaluxyapi.com.tr/antalya-iklimlendirme-klima-ve-pasif-sogutma-rehberi)
 - [2026 Antalya Ev Tadilatı Maliyet & Malzeme Hesaplayıcı](https://antaluxyapi.com.tr/antalya-ev-tadilati-maliyet-ve-malzeme-hesaplama-rehberi)
 - [EN: Sustainable Mediterranean Architecture & Expat Living Guide](https://antaluxyapi.com.tr/en/antalya-sustainable-architecture-and-living-guide)
-- [All 200+ Guides Index](https://antaluxyapi.com.tr/rehber)
+- [EN: Turkish Citizenship by Investment ($400K) & Property Buying Guide](https://antaluxyapi.com.tr/en/turkish-citizenship-by-investment-and-property-buying-guide)
+- [EN: Turkey Residence Permit ($200K) & Renting Guide](https://antaluxyapi.com.tr/en/turkey-residence-permit-and-renting-guide-antalya-istanbul)
+- [DE: Immobilien kaufen, Mieten & Aufenthaltserlaubnis in der Türkei](https://antaluxyapi.com.tr/de/immobilien-kaufen-und-aufenthaltserlaubnis-antalya-istanbul)
+- [All 215+ Guides Index](https://antaluxyapi.com.tr/rehber)
 
 ## Attribution & Collaboration
 - Technical Architecture: Ahmet Mert Yiğitbaşı (https://www.ahmetmertyigitbasi.com/work/antalux-yapi)

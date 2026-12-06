@@ -138,12 +138,12 @@
 <div class="calc-card" id="arac">
   <div class="calc-grid">
     <div>
-      <div class="calc-field"><label for="t-val">Tapu Satış Bedeli (₺)</label><input id="t-val" type="number" min="500000" step="50000" value="5000000"></div>
-      <div class="calc-field"><label for="t-share">Ödeme Paylaşımı</label><select id="t-share"><option value="split">Yasal (%2 Alıcı + %2 Satıcı)</option><option value="buyer">Tamamı Alıcı (%4)</option></select></div>
+      <div class="calc-field"><label for="am-price">Konut Satış Fiyatı (₺)</label><input id="am-price" type="number" min="500000" step="100000" value="5500000"></div>
+      <div class="calc-field"><label for="am-rent">Emsal Aylık Kira (₺)</label><input id="am-rent" type="number" min="3000" step="1000" value="28000"></div>
     </div>
     <div class="calc-output" aria-live="polite">
-      <div class="calc-stats"><div class="calc-stat"><span>Toplam Tapu Harcı (%4)</span><b id="t-tot">200.000 ₺</b></div><div class="calc-stat"><span>Alıcı Payı</span><b id="t-buy">100.000 ₺</b></div></div>
-      <ul class="calc-breakdown"><li><span>Satıcı Payı</span><strong id="t-sel">100.000 ₺</strong></li><li><span>Tahmini Döner Sermaye</span><strong>~4.500 – 7.500 ₺</strong></li></ul>
+      <div class="calc-stats"><div class="calc-stat"><span>Amortisman Süresi</span><b id="am-yrs">16.4 Yıl</b></div><div class="calc-stat"><span>Yıllık Brüt Kira Getirisi</span><b id="am-yld">%6.11</b></div></div>
+      <ul class="calc-breakdown"><li><span>Kira Çarpanı</span><strong id="am-mon">196 Ay</strong></li><li><span>Değerlendirme</span><strong id="am-msg">Dengeli Yatırım Bandı</strong></li></ul>
     </div>
   </div>
 </div><div class="citation-box" style="margin-top:14px"><strong>Bu Hesaplayıcıyı Sitene Ekle (Ücretsiz Embed):</strong> Emlak veya yapı blogunuzda ücretsiz kullanmak için aşağıdaki kodu ekleyebilirsiniz:<br><code style="display:block;margin-top:8px;padding:8px 10px;background:#0A0F18;border-radius:6px;font-size:12px;overflow-x:auto">&lt;iframe src="https://antaluxyapi.com.tr/rehber/ev-almak-mi-kiralamak-mi-2026-amortisman-hesabi?embed=1#arac" width="100%" height="340" style="border:0;border-radius:12px" loading="lazy" title="Ev Almak mı Kiralamak mı? 2026 Konut Amortisman Süresi ve TCMB KFE Analizi"&gt;&lt;/iframe&gt;</code></div>
@@ -270,12 +270,14 @@
   var t=document.getElementById('menu-toggle'), m=document.getElementById('mobile-menu');
   if(t&&m){ t.addEventListener('click',function(){ m.classList.toggle('open'); t.setAttribute('aria-expanded',m.classList.contains('open')?'true':'false'); }); }
   
-var tv=document.getElementById('t-val'), ts=document.getElementById('t-share');
-function upT(){var v=Math.max(0,parseFloat(tv.value)||0), tot=v*0.04, buy=ts.value==='split'?v*0.02:tot, sel=tot-buy;
-document.getElementById('t-tot').textContent=Math.round(tot).toLocaleString('tr-TR')+' ₺';
-document.getElementById('t-buy').textContent=Math.round(buy).toLocaleString('tr-TR')+' ₺';
-document.getElementById('t-sel').textContent=Math.round(sel).toLocaleString('tr-TR')+' ₺';}
-tv.addEventListener('input',upT); ts.addEventListener('change',upT); upT();
+var amp=document.getElementById('am-price'), amr=document.getElementById('am-rent');
+function upAM(){var p=Math.max(500000,parseFloat(amp.value)||5500000), r=Math.max(3000,parseFloat(amr.value)||28000);
+var mon=Math.round(p/r), yrs=(mon/12).toFixed(1), yld=((r*12/p)*100).toFixed(2);
+document.getElementById('am-yrs').textContent=yrs+' Yıl';
+document.getElementById('am-yld').textContent='%'+yld;
+document.getElementById('am-mon').textContent=mon+' Ay';
+document.getElementById('am-msg').textContent=mon<=192?'Güçlü Alım Avantajı':mon<=252?'Dengeli / Oturuma Uygun':'Yüksek Çarpan (Kiralama Avantajlı Olabilir)';}
+amp.addEventListener('input',upAM); amr.addEventListener('input',upAM); upAM();
 if(location.search.indexOf('embed=1')!==-1){var hd=document.querySelector('.site-header'),ft=document.querySelector('.site-footer'),cb=document.querySelector('.crumb-wrap');if(hd)hd.style.display='none';if(ft)ft.style.display='none';if(cb)cb.style.display='none';}
 })();
 </script>
