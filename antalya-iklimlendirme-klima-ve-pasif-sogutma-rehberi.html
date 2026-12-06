@@ -187,6 +187,10 @@
               </div>
             </div>
           </div>
+          <div class="citation-box" style="margin-top:14px">
+            <strong>Bu Klima BTU Hesaplayıcısını Sitene Ekle (Ücretsiz Embed):</strong> Gayrimenkul veya dekorasyon sitenizde ücretsiz sunmak için aşağıdaki kodu ekleyebilirsiniz:<br>
+            <code style="display:block;margin-top:8px;padding:8px 10px;background:#0A0F18;border-radius:6px;font-size:12px;overflow-x:auto">&lt;iframe src="https://antaluxyapi.com.tr/antalya-iklimlendirme-klima-ve-pasif-sogutma-rehberi?embed=1#btu-araci" width="100%" height="360" style="border:0;border-radius:12px" loading="lazy" title="Antalya Klima BTU Hesaplayıcı"&gt;&lt;/iframe&gt;</code>
+          </div>
         </section>
 
         <section id="cephe-yonu" class="section-block">
@@ -342,6 +346,7 @@
   }
   [areaEl,dirEl,flEl,pplEl].forEach(function(el){ if(el){ el.addEventListener('input',calcBTU); el.addEventListener('change',calcBTU); } });
   calcBTU();
+  if(location.search.indexOf('embed=1')!==-1){var hd=document.querySelector('.site-header'),ft=document.querySelector('.site-footer'),cb=document.querySelector('.crumb-wrap');if(hd)hd.style.display='none';if(ft)ft.style.display='none';if(cb)cb.style.display='none';}
 })();
 </script>
 </body>
