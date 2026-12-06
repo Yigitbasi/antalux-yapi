@@ -16,6 +16,7 @@
   <url><loc>https://antaluxyapi.com.tr/sablonlar</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://antaluxyapi.com.tr/mevzuat-karar-semalari</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://antaluxyapi.com.tr/teknik-diyagram-arsivi</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/4-buyuk-sehir-konut-iklim-ve-maliyet-kiyaslamasi-2026</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
   <url><loc>https://antaluxyapi.com.tr/bolgeler/muratpasa</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://antaluxyapi.com.tr/bolgeler/konyaalti</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://antaluxyapi.com.tr/bolgeler/lara</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
@@ -24,6 +25,9 @@
   <url><loc>https://antaluxyapi.com.tr/bolgeler/aksu</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://antaluxyapi.com.tr/bolgeler/kemer</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://antaluxyapi.com.tr/bolgeler/alanya</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/istanbul</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/ankara</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/bolgeler/izmir</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://antaluxyapi.com.tr/rehber/antalya-iskan-nedir-nasil-sorgulanir</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://antaluxyapi.com.tr/rehber/kat-irtifaki-ile-kat-mulkiyeti-farki-2026</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://antaluxyapi.com.tr/rehber/antalya-tarlaya-ev-yapma-sartlari-2026</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -194,6 +198,15 @@
   <url><loc>https://antaluxyapi.com.tr/rehber/turkiye-geneli-villa-ve-mustakil-ev-guvenlik-sistemleri</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://antaluxyapi.com.tr/rehber/kiralik-ve-satilik-ev-fotograflama-ve-ilan-hazirlama</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://antaluxyapi.com.tr/rehber/evde-hava-kalitesi-karbondioksit-ve-bitki-cozumleri</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/satilik-ev-alirken-kontrol-listesi-tapu-iskani-ekspertiz-2026</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/kiralik-ev-tutarken-dikkat-edilecekler-depozito-tahliye-2026</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/2026-kira-artis-orani-hesaplama-ve-ev-sahibi-kiraci-haklari</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/kentsel-donusum-kira-yardimi-basvurusu-2026-istanbul-ankara-izmir-antalya</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/ev-almak-mi-kiralamak-mi-2026-amortisman-hesabi</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/dask-deprem-sigortasi-2026-teminat-ve-prim-hesaplama</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/istanbul-iski-su-aboneligi-ve-igdas-islemleri</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/ankara-aski-su-aboneligi-ve-baskentgaz-islemleri</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://antaluxyapi.com.tr/rehber/izmir-izsu-su-aboneligi-ve-izmirgaz-islemleri</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://antaluxyapi.com.tr/kunye</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://antaluxyapi.com.tr/isbirligi</loc><lastmod>2026-12-06</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
 </urlset>
