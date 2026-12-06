@@ -24,7 +24,8 @@
 - [EN: Turkish Citizenship by Investment ($400K) & Property Buying Guide](https://antaluxyapi.com.tr/en/turkish-citizenship-by-investment-and-property-buying-guide)
 - [EN: Turkey Residence Permit ($200K) & Renting Guide](https://antaluxyapi.com.tr/en/turkey-residence-permit-and-renting-guide-antalya-istanbul)
 - [DE: Immobilien kaufen, Mieten & Aufenthaltserlaubnis in der Türkei](https://antaluxyapi.com.tr/de/immobilien-kaufen-und-aufenthaltserlaubnis-antalya-istanbul)
-- [All 215+ Guides Index](https://antaluxyapi.com.tr/rehber)
+- [AR: دليل شراء العقارات والإقامة ($200K) والجنسية ($400K) في تركيا](https://antaluxyapi.com.tr/ar/buying-property-and-residence-in-turkey-2026)
+- [All 225+ Guides Index](https://antaluxyapi.com.tr/rehber)
 
 ## Attribution & Collaboration
 - Technical Architecture: Ahmet Mert Yiğitbaşı (https://www.ahmetmertyigitbasi.com/work/antalux-yapi)
