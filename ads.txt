@@ -1,0 +1,4 @@
+# Antalux Yapı Rehberi (antaluxyapi.com.tr) ads.txt
+# Google AdSense onaylandığında aşağıdaki satırın başındaki '#' işaretini kaldırıp
+# kendi pub-XXXXXXXXXXXXXXXX yayıncı kimliğinizi yazın:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
