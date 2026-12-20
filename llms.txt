@@ -29,7 +29,10 @@
 - [FA: راهنمای خرید ملک، اقامت ($200K) و شهروندی ترکیه ($400K) 2026](https://antaluxyapi.com.tr/fa/buying-property-and-residence-in-turkey-2026)
 - [LED Işık Havuzu Tavan Ölçü & 2026 Maliyet Hesaplayıcı](https://antaluxyapi.com.tr/rehber/led-isik-havuzu)
 - [Türkiye Su, Elektrik ve Doğalgaz Abonelik Merkezi (2026–2027)](https://antaluxyapi.com.tr/rehber/turkiye-abonelik-ve-tasinma-rehberi)
-- [All 234+ Guides Index](https://antaluxyapi.com.tr/rehber)
+- [Ücretsiz Tapu Harcı, Klima BTU & Yapı Hesaplayıcıları Merkezi](https://antaluxyapi.com.tr/araclar)
+- [Tapu Harcı Hesaplama Aracı (%2 Alıcı + %2 Satıcı)](https://antaluxyapi.com.tr/rehber/tapu-harci-hesaplama-araci)
+- [Klima BTU Hesaplama Aracı (Oda m² & Kapasite)](https://antaluxyapi.com.tr/rehber/klima-btu-hesaplama-araci)
+- [All 237+ Guides Index](https://antaluxyapi.com.tr/rehber)
 
 ## Attribution & Collaboration
 - Technical Architecture: Ahmet Mert Yiğitbaşı (https://www.ahmetmertyigitbasi.com/work/antalux-yapi)
