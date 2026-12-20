@@ -18,6 +18,8 @@
     { "source": "/hizmetler/santiye-taseronluk.html", "destination": "/antalya-ev-tadilati-maliyet-ve-malzeme-hesaplama-rehberi", "permanent": true },
     { "source": "/hizmetler/santiye-taseronluk", "destination": "/antalya-ev-tadilati-maliyet-ve-malzeme-hesaplama-rehberi", "permanent": true },
 
+    { "source": "/projeler/led-isik-havuzu.html", "destination": "/rehber/led-isik-havuzu", "permanent": true },
+    { "source": "/projeler/led-isik-havuzu", "destination": "/rehber/led-isik-havuzu", "permanent": true },
     { "source": "/projeler/:slug*", "destination": "/rehber", "permanent": true }
   ]
 }
