@@ -36,4 +36,4 @@
 
 ## Attribution & Collaboration
 - Technical Architecture: Ahmet Mert Yiğitbaşı (https://www.ahmetmertyigitbasi.com/work/antalux-yapi)
-- Editorial & Brand Collaboration: hello@turkiyevibe.com (https://antaluxyapi.com.tr/isbirligi)
+- Editorial & Brand Collaboration: iletisim@ahmetmertyigitbasi.com (https://antaluxyapi.com.tr/isbirligi)
